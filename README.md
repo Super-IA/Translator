@@ -1,0 +1,2 @@
+# Translator-
+Traductor para ZeppOs 
